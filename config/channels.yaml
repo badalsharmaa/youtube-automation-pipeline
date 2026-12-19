@@ -1,0 +1,42 @@
+# Master Multi-Channel Registry
+# Add each YouTube channel here so automation skills route topics, scripts,
+# voiceovers, and uploads to the exact right channel without cross-contamination.
+
+channels:
+  science_what_if:
+    display_name: "Cosmic What If"
+    handle: "@cosmic_what_if_tbd"
+    channel_id: "UC_REPLACE_ME_SCIENCE"
+    workspace: "channels/science_what_if"
+    niche: "Animated Science, Space & 'What If' Physics Explainers"
+    target_audience: "Curious global English audience, science & space enthusiasts (16-45)"
+    formats:
+      - long_form_16_9
+      - shorts_9_16
+    tone: "Cinematic, mind-bending, rigorous yet accessible, fast-paced"
+    upload_defaults:
+      privacy_status: "unlisted"   # Always upload as unlisted/private first for QA
+      category_id: "28"            # 28 = Science & Technology
+      default_language: "en"
+    auth:
+      client_secret: "config/credentials/client_secret.json"
+      token_file: "config/credentials/token_science_what_if.json"
+
+  wealth_history_untold:
+    display_name: "Untold Empires"
+    handle: "@untold_empires_tbd"
+    channel_id: "UC_REPLACE_ME_WEALTH"
+    workspace: "channels/wealth_history_untold"
+    niche: "Untold Business Empires, Wealth & Historical Mysteries"
+    target_audience: "Entrepreneurs, finance/history buffs, documentary viewers (22-50)"
+    formats:
+      - long_form_16_9
+      - shorts_9_16
+    tone: "Dramatic, analytical, high-stakes documentary storytelling"
+    upload_defaults:
+      privacy_status: "unlisted"
+      category_id: "27"            # 27 = Education
+      default_language: "en"
+    auth:
+      client_secret: "config/credentials/client_secret.json"
+      token_file: "config/credentials/token_wealth_history_untold.json"

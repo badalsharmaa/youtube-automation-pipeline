@@ -1,0 +1,28 @@
+channel_slug: "wealth_history_untold"
+display_name: "Untold Empires"
+handle: "@untold_empires_tbd"
+channel_id: "UC_REPLACE_ME_WEALTH"
+
+editorial:
+  niche: "Untold Business Empires, Wealth & Historical Mysteries"
+  unique_angle: "Human psychology, hubris, and 'sliding doors' billion-dollar decisions backed by real numbers"
+  banned_cliches:
+    - "Hey guys, welcome back to the channel"
+    - "Without further ado"
+    - "Let's dive right in"
+  pacing_rule: "AI cinematic scene + Python data chart/timeline every 3-5 seconds; open loop every 90 seconds"
+
+visual_identity:
+  style_prompt_prefix: "Moody vintage documentary cinematography, dramatic chiaroscuro lighting, 35mm film grain, period-accurate details, no text"
+  aspect_ratio_long: "16:9 (1920x1080)"
+  aspect_ratio_shorts: "9:16 (1080x1920)"
+  caption_style: "Crisp gold/white editorial subtitles"
+  thumbnail_rules:
+    - "Max 3-4 words on thumbnail"
+    - "Dramatic portrait or iconic object + bold monetary/irony contrast"
+
+publishing:
+  default_privacy: "unlisted"
+  optimal_publish_days: ["Wednesday", "Saturday"]
+  optimal_publish_time_ist: "20:00"
+  playlists: []

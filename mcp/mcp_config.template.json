@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "youtube-channel-1": {
+      "command": "/home/badalsharmaa/antigravity-server/partitions/bhavuk/bhavuk/youtube/mcp/youtube-mcp-server/.venv/bin/youtube-studio-mcp",
+      "env": {
+        "YOUTUBE_MCP_CLIENT_SECRET": "/home/badalsharmaa/antigravity-server/partitions/bhavuk/bhavuk/youtube/config/credentials/client_secret.json",
+        "YOUTUBE_MCP_TOKEN_PATH": "/home/badalsharmaa/antigravity-server/partitions/bhavuk/bhavuk/youtube/config/credentials/token_channel_1.json",
+        "YOUTUBE_API_KEY": "OPTIONAL_PUBLIC_DATA_API_KEY"
+      }
+    }
+  }
+}

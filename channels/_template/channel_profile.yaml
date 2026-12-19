@@ -1,0 +1,29 @@
+# Channel Profile Template
+# Copy `channels/_template/` to `channels/<channel_slug>/` for each new channel.
+
+channel_slug: "replace_with_slug"
+display_name: "Channel Display Name"
+handle: "@channel_handle"
+channel_id: "UC_REPLACE_ME"
+
+editorial:
+  niche: "Define exact niche"
+  unique_angle: "What makes this channel different from generic listicles?"
+  banned_cliches:
+    - "Hey guys, welcome back to the channel"
+    - "Don't forget to like and subscribe" # Put CTA naturally at payoff/end
+  pacing_rule: "Visual cut or pattern interrupt every 2-4 seconds; open loop every 90 seconds"
+
+visual_identity:
+  aspect_ratio_long: "16:9 (1920x1080)"
+  aspect_ratio_shorts: "9:16 (1080x1920)"
+  caption_style: "Bold dynamic word-timed captions"
+  thumbnail_rules:
+    - "Max 3-4 words on thumbnail"
+    - "Thumbnail poses a question; Title answers it (or vice versa)"
+
+publishing:
+  default_privacy: "unlisted"
+  optimal_publish_days: ["Tuesday", "Thursday", "Saturday"]
+  optimal_publish_time_ist: "19:30"
+  playlists: []

@@ -1,0 +1,28 @@
+channel_slug: "science_what_if"
+display_name: "Cosmic What If"
+handle: "@cosmic_what_if_tbd"
+channel_id: "UC_REPLACE_ME_SCIENCE"
+
+editorial:
+  niche: "Animated Science, Space & 'What If' Physics Explainers"
+  unique_angle: "Anchor wild hypotheticals to real 2025-2026 astrophysics data (JWST, Roman Telescope, LIGO, IXPE)"
+  banned_cliches:
+    - "Hey guys, welcome back to the channel"
+    - "Before we begin, smash that like button"
+    - "In this video, we will explore"
+  pacing_rule: "AI visual/scene change every 3-5 seconds; open loop every 90 seconds"
+
+visual_identity:
+  style_prompt_prefix: "Cinematic photorealistic 8K sci-fi documentary visualization, volumetric lighting, deep space scale, dramatic contrast, no text"
+  aspect_ratio_long: "16:9 (1920x1080)"
+  aspect_ratio_shorts: "9:16 (1080x1920)"
+  caption_style: "Clean bold white sans-serif word-timed captions"
+  thumbnail_rules:
+    - "Max 3-4 words on thumbnail"
+    - "High-contrast cosmic/Earth visual showing immediate stakes"
+
+publishing:
+  default_privacy: "unlisted"
+  optimal_publish_days: ["Tuesday", "Friday"]
+  optimal_publish_time_ist: "19:30"
+  playlists: []

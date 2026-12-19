@@ -1,0 +1,101 @@
+{
+  "channel_slug": "science_what_if",
+  "title": "What If Earth's Magnetic Field Flipped?",
+  "format": "9:16",
+  "open_loop_timestamps": [12.6, 25.2],
+  "scenes": [
+    {
+      "scene_id": "s1_hook",
+      "narration_text": "Right now, your compass points north. What if tomorrow, it pointed south?",
+      "visual_prompt": "Earth's glowing magnetic field lines reversing polarity in deep space",
+      "start_sec": 0.0,
+      "end_sec": 4.2,
+      "motion_type": "ken_burns",
+      "sfx_cue": "channels/science_what_if/assets/magnetic_flip/whoosh.wav",
+      "is_pattern_interrupt": true,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s1_hook.png"
+    },
+    {
+      "scene_id": "s2_shield",
+      "narration_text": "Earth's magnetic shield deflects deadly solar wind every single second.",
+      "visual_prompt": "Solar wind particles slamming into Earth's blue magnetosphere shield",
+      "start_sec": 4.2,
+      "end_sec": 8.4,
+      "motion_type": "ken_burns",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s2_shield.png"
+    },
+    {
+      "scene_id": "s3_weakening",
+      "narration_text": "During a pole flip, that shield drops to ten percent strength.",
+      "visual_prompt": "Magnetosphere dropping to 10% strength during geomagnetic reversal",
+      "start_sec": 8.4,
+      "end_sec": 12.6,
+      "motion_type": "ken_burns",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s3_weakening.png"
+    },
+    {
+      "scene_id": "s4_auroras",
+      "narration_text": "Suddenly, auroras wouldn't just glow at the poles. They'd light up the equator.",
+      "visual_prompt": "Neon green and violet auroras illuminating tropical skies",
+      "start_sec": 12.6,
+      "end_sec": 16.8,
+      "motion_type": "ken_burns",
+      "sfx_cue": "channels/science_what_if/assets/magnetic_flip/whoosh.wav",
+      "is_pattern_interrupt": true,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s4_auroras.png"
+    },
+    {
+      "scene_id": "s5_satellites",
+      "narration_text": "Radiation storms would fry satellites and knock out power grids.",
+      "visual_prompt": "Low-Earth orbit satellites hit by intense cosmic radiation bursts",
+      "start_sec": 16.8,
+      "end_sec": 21.0,
+      "motion_type": "ken_burns",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s5_satellites.png"
+    },
+    {
+      "scene_id": "s6_birds",
+      "narration_text": "Migrating birds and whales, guided by magnetic crystals, would lose their map.",
+      "visual_prompt": "Flock of birds navigating disrupted geomagnetic grid lines",
+      "start_sec": 21.0,
+      "end_sec": 25.2,
+      "motion_type": "ken_burns",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s6_birds.png"
+    },
+    {
+      "scene_id": "s7_history",
+      "narration_text": "Here's the wild part: Earth has already flipped over one hundred times.",
+      "visual_prompt": "180+ Geomagnetic Reversals recorded in ocean floor basalt",
+      "start_sec": 25.2,
+      "end_sec": 29.4,
+      "motion_type": "ken_burns",
+      "sfx_cue": "channels/science_what_if/assets/magnetic_flip/whoosh.wav",
+      "is_pattern_interrupt": true,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s7_history.png"
+    },
+    {
+      "scene_id": "s8_timing",
+      "narration_text": "The last flip happened seven hundred eighty thousand years ago.",
+      "visual_prompt": "Glowing hourglass in space with Earth's molten core",
+      "start_sec": 29.4,
+      "end_sec": 33.6,
+      "motion_type": "ken_burns",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s8_timing.png"
+    },
+    {
+      "scene_id": "s9_outro",
+      "narration_text": "The field is weakening right now. Would humanity survive the next flip?",
+      "visual_prompt": "Earth rotating in darkness with flickering magnetic poles",
+      "start_sec": 33.6,
+      "end_sec": 37.8,
+      "motion_type": "ken_burns",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/science_what_if/assets/magnetic_flip/s9_outro.png"
+    }
+  ]
+}

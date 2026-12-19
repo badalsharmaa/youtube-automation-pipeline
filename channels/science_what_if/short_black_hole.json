@@ -1,0 +1,68 @@
+{
+  "channel_slug": "science_what_if",
+  "title": "What If You Fell Into a Black Hole?",
+  "format": "9:16",
+  "open_loop_timestamps": [8.4, 16.8],
+  "scenes": [
+    {
+      "scene_id": "s1_hook",
+      "narration_text": "If you fell into a black hole, you wouldn't just vanish. Reality would split in two.",
+      "visual_prompt": "black hole accretion disk space",
+      "start_sec": 0.0,
+      "end_sec": 4.2,
+      "sfx_cue": "sub_drop",
+      "callout": "REALITY SPLITS IN TWO",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s2_outside",
+      "narration_text": "To a friend watching from outside, you appear frozen at the edge forever.",
+      "visual_prompt": "event horizon black hole",
+      "start_sec": 4.2,
+      "end_sec": 8.4,
+      "sfx_cue": "whoosh",
+      "callout": "FROZEN AT THE EDGE",
+      "is_pattern_interrupt": false
+    },
+    {
+      "scene_id": "s3_time",
+      "narration_text": "Gravity bends time itself, stretching your last second into eternity.",
+      "visual_prompt": "deep space galaxy stars",
+      "start_sec": 8.4,
+      "end_sec": 12.6,
+      "sfx_cue": "ui_pop",
+      "callout": "TIME DILATION: INFINITE",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s4_spaghetti",
+      "narration_text": "Inside the horizon, gravity pulls your feet millions of times harder than your head.",
+      "visual_prompt": "supernova star explosion space",
+      "start_sec": 12.6,
+      "end_sec": 16.8,
+      "sfx_cue": "sub_drop",
+      "callout": "SPAGHETTIFICATION",
+      "is_pattern_interrupt": false
+    },
+    {
+      "scene_id": "s5_future",
+      "narration_text": "Looking back, you'd watch the entire future of the universe fast-forward.",
+      "visual_prompt": "hubble deep field galaxies",
+      "start_sec": 16.8,
+      "end_sec": 21.0,
+      "sfx_cue": "whoosh",
+      "callout": "UNIVERSE FAST-FORWARDS",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s6_outro",
+      "narration_text": "Within milliseconds, every atom is ripped apart—leaving only quantum echoes.",
+      "visual_prompt": "hawking radiation quantum",
+      "start_sec": 21.0,
+      "end_sec": 25.2,
+      "sfx_cue": "ui_pop",
+      "callout": "QUANTUM ECHOES",
+      "is_pattern_interrupt": false
+    }
+  ]
+}

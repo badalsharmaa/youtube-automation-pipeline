@@ -1,0 +1,104 @@
+{
+  "channel_slug": "wealth_history_untold",
+  "title": "The Man Who Poisoned the Planet Twice",
+  "format": "9:16",
+  "open_loop_timestamps": [12.0, 24.0],
+  "scenes": [
+    {
+      "scene_id": "s1_hook",
+      "narration_text": "One chemist accidentally poisoned the entire planet, not once, but twice.",
+      "visual_prompt": "1920s chemist in dark lab holding glowing golden flask",
+      "start_sec": 0.0,
+      "end_sec": 4.2,
+      "motion_type": "ken_burns",
+      "sfx_cue": "sub_drop",
+      "callout": "ONE CHEMIST. TWO DISASTERS.",
+      "is_pattern_interrupt": true,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s1_hook.png"
+    },
+    {
+      "scene_id": "s2_engine",
+      "narration_text": "In 1921, Thomas Midgley needed a cheap fix for knocking car engines.",
+      "visual_prompt": "1920s automobile engine knocking with fiery sparks",
+      "start_sec": 4.2,
+      "end_sec": 8.4,
+      "motion_type": "ken_burns",
+      "sfx_cue": "whoosh",
+      "callout": "1921: ENGINE KNOCK",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s2_engine.png"
+    },
+    {
+      "scene_id": "s3_lead",
+      "narration_text": "His answer was adding toxic lead to gasoline, rebranded simply as Ethyl.",
+      "visual_prompt": "Liquid metallic lead pouring into vintage gasoline vat",
+      "start_sec": 8.4,
+      "end_sec": 12.6,
+      "motion_type": "ken_burns",
+      "sfx_cue": "ui_pop",
+      "callout": "LEADED GASOLINE",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s3_lead.png"
+    },
+    {
+      "scene_id": "s4_coverup",
+      "narration_text": "When factory workers hallucinated and died, Midgley held a press stunt.",
+      "visual_prompt": "Shadowy 1920s corporate boardroom noir lighting",
+      "start_sec": 12.6,
+      "end_sec": 16.8,
+      "motion_type": "ken_burns",
+      "sfx_cue": "whoosh",
+      "callout": "CORPORATE COVER-UP",
+      "is_pattern_interrupt": true,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s4_coverup.png"
+    },
+    {
+      "scene_id": "s5_chart",
+      "narration_text": "For fifty years, atmospheric lead skyrocketed, stealing millions of IQ points.",
+      "visual_prompt": "Atmospheric lead surge chart 1920-1990",
+      "start_sec": 16.8,
+      "end_sec": 21.0,
+      "motion_type": "ken_burns",
+      "sfx_cue": "ui_pop",
+      "callout": "50 YEARS OF TOXIC LEAD",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s5_chart.png"
+    },
+    {
+      "scene_id": "s6_fridge",
+      "narration_text": "Then, to make safer refrigerators, he invented Freon and CFC gases.",
+      "visual_prompt": "1930s porcelain refrigerator leaking neon-blue vapor",
+      "start_sec": 21.0,
+      "end_sec": 25.2,
+      "motion_type": "ken_burns",
+      "sfx_cue": "whoosh",
+      "callout": "1928: FREON & CFCs",
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s6_fridge.png"
+    },
+    {
+      "scene_id": "s7_ozone",
+      "narration_text": "Decades later, those gases tore a massive hole in Earth's ozone layer.",
+      "visual_prompt": "Earth from space with violet hole in ozone layer",
+      "start_sec": 25.2,
+      "end_sec": 29.4,
+      "motion_type": "ken_burns",
+      "sfx_cue": "sub_drop",
+      "callout": "OZONE LAYER BREACH",
+      "is_pattern_interrupt": true,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s7_ozone.png"
+    },
+    {
+      "scene_id": "s8_outro",
+      "narration_text": "Midgley died praised as a genius, unaware he reshaped Earth's atmosphere forever.",
+      "visual_prompt": "Vintage brass stopwatch and cracked glass flask in golden light",
+      "start_sec": 29.4,
+      "end_sec": 33.8,
+      "motion_type": "ken_burns",
+      "sfx_cue": "ui_pop",
+      "callout": null,
+      "is_pattern_interrupt": false,
+      "asset_path": "channels/wealth_history_untold/assets/midgley/s8_outro.png"
+    }
+  ]
+}

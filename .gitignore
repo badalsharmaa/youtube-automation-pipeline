@@ -1,0 +1,29 @@
+# Python virtualenvs & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Remotion
+node_modules/
+pipeline/adapters/remotion/public/staging/
+pipeline/adapters/remotion/.remotion/
+
+# Large binary models & media caches
+pipeline/models/
+pipeline/assets/video_cache/
+channels/*/builds/
+channels/*/assets/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.onnx
+*.bin
+
+# Secrets & OAuth credentials
+config/credentials/*
+!config/credentials/.gitkeep
+
+# Embedded cloned MCP repo
+mcp/youtube-mcp-server/

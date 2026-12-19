@@ -1,0 +1,68 @@
+{
+  "channel_slug": "science_what_if",
+  "title": "What If the Sun Vanished Right Now?",
+  "format": "9:16",
+  "open_loop_timestamps": [12.0, 24.0],
+  "scenes": [
+    {
+      "scene_id": "s1_hook",
+      "narration_text": "If the Sun vanished right now, you wouldn't even notice for eight minutes.",
+      "visual_prompt": "solar flare sun surface",
+      "start_sec": 0.0,
+      "end_sec": 4.2,
+      "sfx_cue": "sub_drop",
+      "callout": "8 MINUTES OF LIGHT LEFT",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s2_gravity",
+      "narration_text": "Sunlight and gravity travel at the exact same speed, so Earth keeps orbiting.",
+      "visual_prompt": "earth rotating space",
+      "start_sec": 4.2,
+      "end_sec": 8.4,
+      "sfx_cue": "whoosh",
+      "callout": "107,000 KM/H ORBIT",
+      "is_pattern_interrupt": false
+    },
+    {
+      "scene_id": "s3_darkness",
+      "narration_text": "At minute eight, the sky snaps pitch black and Earth flings into deep space.",
+      "visual_prompt": "earth night aurora space",
+      "start_sec": 8.4,
+      "end_sec": 12.6,
+      "sfx_cue": "sub_drop",
+      "callout": "0:08:20 — TOTAL DARKNESS",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s4_freeze",
+      "narration_text": "Within one week, average surface temperatures plummet below zero degrees Celsius.",
+      "visual_prompt": "earth ice winter snow",
+      "start_sec": 12.6,
+      "end_sec": 16.8,
+      "sfx_cue": "ui_pop",
+      "callout": "WEEK 1: BELOW 0°C",
+      "is_pattern_interrupt": false
+    },
+    {
+      "scene_id": "s5_oceans",
+      "narration_text": "Within one year, the oceans freeze solid, trapping liquid water deep below.",
+      "visual_prompt": "antarctica ocean ice",
+      "start_sec": 16.8,
+      "end_sec": 21.0,
+      "sfx_cue": "whoosh",
+      "callout": "YEAR 1: FROZEN OCEANS",
+      "is_pattern_interrupt": false
+    },
+    {
+      "scene_id": "s6_life",
+      "narration_text": "Microbes near volcanic ocean vents would survive for billions of years in darkness.",
+      "visual_prompt": "deep space nebula stars",
+      "start_sec": 21.0,
+      "end_sec": 25.2,
+      "sfx_cue": "ui_pop",
+      "callout": "LIFE SURVIVES DEEP BELOW",
+      "is_pattern_interrupt": true
+    }
+  ]
+}
