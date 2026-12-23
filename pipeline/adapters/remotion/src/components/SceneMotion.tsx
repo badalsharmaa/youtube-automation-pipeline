@@ -10,6 +10,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { DESIGN_TOKENS } from "../design/tokens";
 import { SceneProp } from "../types";
 import { Procedural3DScene } from "./Procedural3DScene";
 
@@ -22,7 +23,7 @@ interface SceneMotionProps {
 export const SceneMotion: React.FC<SceneMotionProps> = ({
   scene,
   sceneIndex,
-  transitionFrames = 8,
+  transitionFrames = DESIGN_TOKENS.motion.transitionFrames,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -31,36 +32,54 @@ export const SceneMotion: React.FC<SceneMotionProps> = ({
     Math.round((scene.endSec - scene.startSec) * fps)
   );
 
-  // Smooth eased motion (minimum scale >= 1.08 so pans never expose edges)
   const progress = interpolate(frame, [0, durationFrames], [0, 1], {
     extrapolateRight: "clamp",
     easing: Easing.inOut(Easing.ease),
   });
 
-  const variant = sceneIndex % 4;
-  let scale = 1.08;
+  // Shot Director grammar: honor explicit scene.motionType, else alternate by index
+  const motion = scene.motionType || "ken_burns";
+  let scale: number = DESIGN_TOKENS.motion.minPanScale;
   let translateX = 0;
   let translateY = 0;
+  let rotateDeg = 0;
 
-  if (variant === 0) {
-    scale = interpolate(progress, [0, 1], [1.04, 1.14]);
-  } else if (variant === 1) {
-    scale = interpolate(progress, [0, 1], [1.14, 1.04]);
-  } else if (variant === 2) {
-    scale = 1.1;
-    translateX = interpolate(progress, [0, 1], [-18, 18]);
+  if (motion === "dolly_in") {
+    scale = interpolate(progress, [0, 1], [1.04, 1.15]);
+  } else if (motion === "dolly_out") {
+    scale = interpolate(progress, [0, 1], [1.15, 1.04]);
+  } else if (motion === "macro_zoom") {
+    scale = interpolate(progress, [0, 1], [1.1, 1.22]);
+  } else if (motion === "whip_pan") {
+    const whip = interpolate(frame, [0, Math.min(18, durationFrames)], [0, 1], {
+      extrapolateRight: "clamp",
+      easing: Easing.out(Easing.cubic),
+    });
+    scale = 1.12;
+    translateX = interpolate(whip, [0, 1], [48, 0]);
+  } else if (motion === "dutch_tilt") {
+    scale = 1.14;
+    rotateDeg = interpolate(progress, [0, 1], [-2.2, 2.2]);
   } else {
-    scale = 1.1;
-    translateY = interpolate(progress, [0, 1], [18, -18]);
+    const variant = sceneIndex % 4;
+    if (variant === 0) {
+      scale = interpolate(progress, [0, 1], [1.04, 1.14]);
+    } else if (variant === 1) {
+      scale = interpolate(progress, [0, 1], [1.14, 1.04]);
+    } else if (variant === 2) {
+      scale = 1.1;
+      translateX = interpolate(progress, [0, 1], [-18, 18]);
+    } else {
+      scale = 1.1;
+      translateY = interpolate(progress, [0, 1], [18, -18]);
+    }
   }
 
-  // Smooth spring punch on pattern interrupts (starts at 1.0, never shrinks below 1.0)
   const punch = scene.isPatternInterrupt
     ? spring({ frame, fps, config: { damping: 14, stiffness: 160 } })
     : 0;
   const finalScale = scale + 0.03 * Math.sin(punch * Math.PI);
 
-  // Cross-dissolve fade-in only (overlaps previous scene, no dark strobe)
   const opacity =
     sceneIndex === 0
       ? 1
@@ -88,7 +107,11 @@ export const SceneMotion: React.FC<SceneMotionProps> = ({
   return (
     <AbsoluteFill style={{ overflow: "hidden", opacity }}>
       {isProcedural ? (
-        <Procedural3DScene themeName={proceduralTheme} sceneIndex={sceneIndex} />
+        <Procedural3DScene
+          themeName={proceduralTheme}
+          sceneIndex={sceneIndex}
+          presetHint={scene.assetPath}
+        />
       ) : imgSrc ? (
         isVideo ? (
           <OffthreadVideo
@@ -98,7 +121,7 @@ export const SceneMotion: React.FC<SceneMotionProps> = ({
               width: "100%",
               height: "100%",
               objectFit: "cover",
-              transform: `scale(${1.02 + 0.04 * progress})`,
+              transform: `scale(${1.02 + 0.04 * progress}) rotate(${rotateDeg}deg)`,
             }}
           />
         ) : (
@@ -108,7 +131,7 @@ export const SceneMotion: React.FC<SceneMotionProps> = ({
               width: "100%",
               height: "100%",
               objectFit: "cover",
-              transform: `translate(${translateX}px, ${translateY}px) scale(${finalScale})`,
+              transform: `translate(${translateX}px, ${translateY}px) scale(${finalScale}) rotate(${rotateDeg}deg)`,
             }}
           />
         )
