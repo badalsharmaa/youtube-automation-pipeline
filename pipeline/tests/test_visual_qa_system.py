@@ -42,7 +42,7 @@ def test_pre_render_auto_trims_black_intro_and_post_render_validates(tmp_path: P
             "-f",
             "lavfi",
             "-i",
-            "color=c=blue:s=320x240:d=2.8",
+            "testsrc=s=320x240:d=2.8",
             "-filter_complex",
             "[0:v][1:v]concat=n=2:v=1:a=0[v]",
             "-map",
@@ -65,3 +65,53 @@ def test_pre_render_auto_trims_black_intro_and_post_render_validates(tmp_path: P
     # Post-render gate should now pass with 0 black segments
     violations = qa.inspect_rendered_video(healed, expected_width=320, expected_height=240)
     assert violations == []
+
+
+def test_visual_qa_rejects_bright_white_slide_and_flat_card(tmp_path: Path) -> None:
+    import pytest
+
+    ffmpeg = shutil.which("ffmpeg")
+    assert ffmpeg, "ffmpeg required"
+
+    white_vid = tmp_path / "white_slide.mp4"
+    subprocess.run(
+        [
+            ffmpeg,
+            "-y",
+            "-f",
+            "lavfi",
+            "-i",
+            "color=c=white:s=320x240:d=2",
+            "-c:v",
+            "libx264",
+            "-pix_fmt",
+            "yuv420p",
+            str(white_vid),
+        ],
+        check=True,
+        capture_output=True,
+    )
+    qa = FFmpegVisualQAInspector()
+    with pytest.raises(ValueError, match="bright-white|flat/blank"):
+        qa.verify_and_fix_scene_asset(white_vid, min_duration_sec=2.0)
+
+    flat_vid = tmp_path / "flat_card.mp4"
+    subprocess.run(
+        [
+            ffmpeg,
+            "-y",
+            "-f",
+            "lavfi",
+            "-i",
+            "color=c=#334455:s=320x240:d=2",
+            "-c:v",
+            "libx264",
+            "-pix_fmt",
+            "yuv420p",
+            str(flat_vid),
+        ],
+        check=True,
+        capture_output=True,
+    )
+    with pytest.raises(ValueError, match="flat/blank"):
+        qa.verify_and_fix_scene_asset(flat_vid, min_duration_sec=2.0)

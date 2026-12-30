@@ -39,10 +39,13 @@ def _load_audio_16k(audio_path: Path) -> np.ndarray:
 
 
 def merge_punctuation_tokens(words: list[WordTimestamp]) -> list[WordTimestamp]:
-    """Merge leading-punctuation or numeric suffix tokens (e.g. '780' + ',000')."""
+    """Merge leading-punctuation, hyphenated, or numeric suffix tokens (e.g. '780' + ',000', 'super' + '-ocean')."""
     merged: list[WordTimestamp] = []
     for wt in words:
-        if merged and wt.word and wt.word[0] in {",", ".", "%", "'", "’", ":", ";", "!", "?"}:
+        if merged and wt.word and (
+            wt.word[0] in {",", ".", "%", "'", "’", ":", ";", "!", "?", "-", "–", "—"}
+            or merged[-1].word.endswith(("-", "–", "—"))
+        ):
             prev = merged[-1]
             merged[-1] = WordTimestamp(
                 word=f"{prev.word}{wt.word}",

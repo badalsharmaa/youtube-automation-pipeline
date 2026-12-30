@@ -17,6 +17,36 @@ _NASA_SEARCH_URL = "https://images-api.nasa.gov/search"
 _COMMONS_API_URL = "https://commons.wikimedia.org/w/api.php"
 _USER_AGENT = "AntigravityYouTubePipeline/1.0 (https://github.com/badalsharmaa)"
 
+_BLOCKED_BROLL_TERMS = (
+    "interview",
+    "briefing",
+    "press",
+    "conference",
+    "top 20",
+    "top 10",
+    "countdown",
+    "explained",
+    "explainer",
+    "animated",
+    "cartoon",
+    "mms",
+    "webinar",
+    "podcast",
+    "panel",
+    "speech",
+    "remarks",
+    "trailer",
+    "promo",
+    "town hall",
+    "q&a",
+)
+
+
+def is_clean_broll_metadata(title: str, description: str = "") -> bool:
+    """Reject talking-head interviews, countdowns, promos, and cartoon explainers."""
+    haystack = f"{title} {description}".lower()
+    return not any(term in haystack for term in _BLOCKED_BROLL_TERMS)
+
 
 def _http_get_json(url: str, timeout: int = 15) -> dict:
     req = urllib.request.Request(url, headers={"User-Agent": _USER_AGENT})
@@ -25,11 +55,16 @@ def _http_get_json(url: str, timeout: int = 15) -> dict:
 
 
 def search_nasa_video(query: str) -> str | None:
-    """Return a direct MP4 URL from NASA's public-domain media API (no key needed)."""
-    qs = urllib.parse.urlencode({"q": query, "media_type": "video", "page_size": 5})
+    """Return a clean direct MP4 URL from NASA's public-domain media API (no key needed)."""
+    qs = urllib.parse.urlencode({"q": query, "media_type": "video", "page_size": 12})
     data = _http_get_json(f"{_NASA_SEARCH_URL}?{qs}")
     items = data.get("collection", {}).get("items", [])
     for item in items:
+        meta = (item.get("data") or [{}])[0]
+        if not is_clean_broll_metadata(
+            meta.get("title", ""), meta.get("description", "")
+        ):
+            continue
         manifest_url = item.get("href")
         if not manifest_url:
             continue
@@ -154,6 +189,10 @@ class FreeHybridVideoAdapter:
     def generate_scene(
         self, prompt: str, aspect: VideoFormat, out_path: Path
     ) -> Path:
+        if prompt.strip().lower().startswith("procedural:"):
+            preset = prompt.split(":", 1)[1].strip().lower()
+            return Path(f"procedural_{self._theme}_{preset}")
+
         for src in self._sources:
             try:
                 url = (

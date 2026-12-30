@@ -1,0 +1,564 @@
+{
+  "channelSlug": "science_what_if",
+  "templateId": "CosmicWhatIf",
+  "format": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "totalDurationSec": 27.97741666666667,
+  "scenes": [
+    {
+      "sceneId": "s1_hook",
+      "narrationText": "If Earth stopped for one second, you'd fly east at a thousand miles per hour.",
+      "startSec": 0.0,
+      "endSec": 4.628333333333334,
+      "motionType": "dolly_in",
+      "callout": "1,670 KM/H INSTANTLY",
+      "isPatternInterrupt": true,
+      "assetPath": "staging/s1_hook.mp4",
+      "audioPath": "staging/s1_hook.wav"
+    },
+    {
+      "sceneId": "s2_inertia",
+      "narrationText": "The ground halts, but our atmosphere and oceans keep their supersonic speed.",
+      "startSec": 4.628333333333334,
+      "endSec": 9.122791666666668,
+      "motionType": "whip_pan",
+      "callout": "SUPERSONIC WINDS",
+      "isPatternInterrupt": false,
+      "assetPath": "staging/s2_inertia.mp4",
+      "audioPath": "staging/s2_inertia.wav"
+    },
+    {
+      "sceneId": "s3_oceans",
+      "narrationText": "Mega-tsunamis taller than skyscrapers would erase every coastline in minutes.",
+      "startSec": 9.122791666666668,
+      "endSec": 13.716583333333336,
+      "motionType": "dutch_tilt",
+      "callout": "GLOBAL MEGA-TSUNAMIS",
+      "isPatternInterrupt": true,
+      "assetPath": "staging/s3_oceans.mp4",
+      "audioPath": "staging/s3_oceans.wav"
+    },
+    {
+      "sceneId": "s4_bulge",
+      "narrationText": "Earth's equatorial bulge collapses, flooding both poles into two super-oceans.",
+      "startSec": 13.716583333333336,
+      "endSec": 18.630000000000003,
+      "motionType": "dolly_out",
+      "callout": "TWO POLAR SUPER-OCEANS",
+      "isPatternInterrupt": false,
+      "assetPath": "procedural_cosmic_globe",
+      "audioPath": "staging/s4_bulge.wav"
+    },
+    {
+      "sceneId": "s5_core",
+      "narrationText": "Our iron core shears, triggering global quakes and killing Earth's magnetic shield.",
+      "startSec": 18.630000000000003,
+      "endSec": 23.523500000000002,
+      "motionType": "macro_zoom",
+      "callout": "MAGNETIC SHIELD OFFLINE",
+      "isPatternInterrupt": true,
+      "assetPath": "procedural_cosmic_solar_orbits",
+      "audioPath": "staging/s5_core.wav"
+    },
+    {
+      "sceneId": "s6_outro",
+      "narrationText": "One second later, Earth spins back up, snapping everything in reverse.",
+      "startSec": 23.523500000000002,
+      "endSec": 27.97741666666667,
+      "motionType": "dolly_in",
+      "callout": "1 SECOND = TOTAL RESET",
+      "isPatternInterrupt": false,
+      "assetPath": "procedural_cosmic_timeline_tunnel",
+      "audioPath": "staging/s6_outro.wav"
+    }
+  ],
+  "wordTimestamps": [
+    {
+      "word": "If",
+      "startSec": 0.0,
+      "endSec": 0.08
+    },
+    {
+      "word": "Earth",
+      "startSec": 0.08,
+      "endSec": 0.24
+    },
+    {
+      "word": "stopped",
+      "startSec": 0.24,
+      "endSec": 0.54
+    },
+    {
+      "word": "for",
+      "startSec": 0.54,
+      "endSec": 0.82
+    },
+    {
+      "word": "one",
+      "startSec": 0.82,
+      "endSec": 0.96
+    },
+    {
+      "word": "second,",
+      "startSec": 0.96,
+      "endSec": 1.36
+    },
+    {
+      "word": "you'd",
+      "startSec": 1.86,
+      "endSec": 1.98
+    },
+    {
+      "word": "fly",
+      "startSec": 1.98,
+      "endSec": 2.2
+    },
+    {
+      "word": "east",
+      "startSec": 2.2,
+      "endSec": 2.54
+    },
+    {
+      "word": "at",
+      "startSec": 2.54,
+      "endSec": 2.82
+    },
+    {
+      "word": "a",
+      "startSec": 2.82,
+      "endSec": 2.88
+    },
+    {
+      "word": "thousand",
+      "startSec": 2.88,
+      "endSec": 3.24
+    },
+    {
+      "word": "miles",
+      "startSec": 3.24,
+      "endSec": 3.64
+    },
+    {
+      "word": "per",
+      "startSec": 3.64,
+      "endSec": 3.98
+    },
+    {
+      "word": "hour.",
+      "startSec": 3.98,
+      "endSec": 4.34
+    },
+    {
+      "word": "The",
+      "startSec": 4.628333333333334,
+      "endSec": 4.6883333333333335
+    },
+    {
+      "word": "ground",
+      "startSec": 4.6883333333333335,
+      "endSec": 4.848333333333334
+    },
+    {
+      "word": "halts,",
+      "startSec": 4.848333333333334,
+      "endSec": 5.428333333333334
+    },
+    {
+      "word": "but",
+      "startSec": 5.648333333333333,
+      "endSec": 5.888333333333334
+    },
+    {
+      "word": "our",
+      "startSec": 5.888333333333334,
+      "endSec": 6.008333333333334
+    },
+    {
+      "word": "atmosphere",
+      "startSec": 6.008333333333334,
+      "endSec": 6.408333333333334
+    },
+    {
+      "word": "and",
+      "startSec": 6.408333333333334,
+      "endSec": 6.788333333333334
+    },
+    {
+      "word": "oceans",
+      "startSec": 6.788333333333334,
+      "endSec": 7.048333333333334
+    },
+    {
+      "word": "keep",
+      "startSec": 7.048333333333334,
+      "endSec": 7.508333333333334
+    },
+    {
+      "word": "their",
+      "startSec": 7.508333333333334,
+      "endSec": 7.748333333333334
+    },
+    {
+      "word": "supersonic",
+      "startSec": 7.748333333333334,
+      "endSec": 8.428333333333335
+    },
+    {
+      "word": "speed.",
+      "startSec": 8.428333333333335,
+      "endSec": 8.648333333333333
+    },
+    {
+      "word": "Mega-tsunamis",
+      "startSec": 9.122791666666668,
+      "endSec": 9.802791666666668
+    },
+    {
+      "word": "taller",
+      "startSec": 9.802791666666668,
+      "endSec": 10.102791666666668
+    },
+    {
+      "word": "than",
+      "startSec": 10.102791666666668,
+      "endSec": 10.542791666666668
+    },
+    {
+      "word": "skyscrapers",
+      "startSec": 10.542791666666668,
+      "endSec": 11.382791666666668
+    },
+    {
+      "word": "would",
+      "startSec": 11.382791666666668,
+      "endSec": 11.522791666666668
+    },
+    {
+      "word": "erase",
+      "startSec": 11.522791666666668,
+      "endSec": 11.762791666666669
+    },
+    {
+      "word": "every",
+      "startSec": 11.762791666666669,
+      "endSec": 12.262791666666669
+    },
+    {
+      "word": "coastline",
+      "startSec": 12.262791666666669,
+      "endSec": 12.642791666666668
+    },
+    {
+      "word": "in",
+      "startSec": 12.642791666666668,
+      "endSec": 13.102791666666668
+    },
+    {
+      "word": "minutes.",
+      "startSec": 13.102791666666668,
+      "endSec": 13.302791666666668
+    },
+    {
+      "word": "Earth's",
+      "startSec": 13.716583333333336,
+      "endSec": 14.056583333333336
+    },
+    {
+      "word": "equatorial",
+      "startSec": 14.056583333333336,
+      "endSec": 14.556583333333336
+    },
+    {
+      "word": "bulge",
+      "startSec": 14.556583333333336,
+      "endSec": 15.016583333333337
+    },
+    {
+      "word": "collapses,",
+      "startSec": 15.016583333333337,
+      "endSec": 15.476583333333336
+    },
+    {
+      "word": "flooding",
+      "startSec": 16.056583333333336,
+      "endSec": 16.256583333333335
+    },
+    {
+      "word": "both",
+      "startSec": 16.256583333333335,
+      "endSec": 16.616583333333335
+    },
+    {
+      "word": "poles",
+      "startSec": 16.616583333333335,
+      "endSec": 16.896583333333336
+    },
+    {
+      "word": "into",
+      "startSec": 16.896583333333336,
+      "endSec": 17.296583333333338
+    },
+    {
+      "word": "two",
+      "startSec": 17.296583333333338,
+      "endSec": 17.596583333333335
+    },
+    {
+      "word": "super-ocean.",
+      "startSec": 17.596583333333335,
+      "endSec": 18.256583333333335
+    },
+    {
+      "word": "Earth's",
+      "startSec": 18.256583333333335,
+      "endSec": 18.256583333333335
+    },
+    {
+      "word": "equatorial",
+      "startSec": 18.256583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "bulge",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "collapses,",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "flooding",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "both",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "poles",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "into",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "two",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "super-ocean,",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "flooding",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "both",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "poles",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "into",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "two",
+      "startSec": 18.276583333333335,
+      "endSec": 18.276583333333335
+    },
+    {
+      "word": "super-ocean.",
+      "startSec": 18.276583333333335,
+      "endSec": 18.356583333333337
+    },
+    {
+      "word": "Our",
+      "startSec": 18.630000000000003,
+      "endSec": 18.71
+    },
+    {
+      "word": "iron",
+      "startSec": 18.71,
+      "endSec": 18.990000000000002
+    },
+    {
+      "word": "core",
+      "startSec": 18.990000000000002,
+      "endSec": 19.310000000000002
+    },
+    {
+      "word": "shears,",
+      "startSec": 19.310000000000002,
+      "endSec": 19.830000000000002
+    },
+    {
+      "word": "triggering",
+      "startSec": 20.050000000000004,
+      "endSec": 20.430000000000003
+    },
+    {
+      "word": "global",
+      "startSec": 20.430000000000003,
+      "endSec": 20.750000000000004
+    },
+    {
+      "word": "quakes",
+      "startSec": 20.750000000000004,
+      "endSec": 21.310000000000002
+    },
+    {
+      "word": "and",
+      "startSec": 21.310000000000002,
+      "endSec": 21.490000000000002
+    },
+    {
+      "word": "killing",
+      "startSec": 21.490000000000002,
+      "endSec": 21.790000000000003
+    },
+    {
+      "word": "Earth's",
+      "startSec": 21.790000000000003,
+      "endSec": 22.330000000000002
+    },
+    {
+      "word": "magnetic",
+      "startSec": 22.330000000000002,
+      "endSec": 22.570000000000004
+    },
+    {
+      "word": "shield.",
+      "startSec": 22.570000000000004,
+      "endSec": 23.070000000000004
+    },
+    {
+      "word": "One",
+      "startSec": 23.523500000000002,
+      "endSec": 23.623500000000003
+    },
+    {
+      "word": "second",
+      "startSec": 23.623500000000003,
+      "endSec": 23.943500000000004
+    },
+    {
+      "word": "later,",
+      "startSec": 23.943500000000004,
+      "endSec": 24.363500000000002
+    },
+    {
+      "word": "Earth",
+      "startSec": 24.603500000000004,
+      "endSec": 24.803500000000003
+    },
+    {
+      "word": "spins",
+      "startSec": 24.803500000000003,
+      "endSec": 25.0835
+    },
+    {
+      "word": "back",
+      "startSec": 25.0835,
+      "endSec": 25.4235
+    },
+    {
+      "word": "up,",
+      "startSec": 25.4235,
+      "endSec": 25.683500000000002
+    },
+    {
+      "word": "snapping",
+      "startSec": 26.003500000000003,
+      "endSec": 26.2635
+    },
+    {
+      "word": "everything",
+      "startSec": 26.2635,
+      "endSec": 26.9035
+    },
+    {
+      "word": "in",
+      "startSec": 26.9035,
+      "endSec": 27.183500000000002
+    },
+    {
+      "word": "reverse.",
+      "startSec": 27.183500000000002,
+      "endSec": 27.4035
+    },
+    {
+      "word": "One",
+      "startSec": 27.4035,
+      "endSec": 27.603500000000004
+    },
+    {
+      "word": "second",
+      "startSec": 27.603500000000004,
+      "endSec": 27.603500000000004
+    },
+    {
+      "word": "later,",
+      "startSec": 27.603500000000004,
+      "endSec": 27.603500000000004
+    },
+    {
+      "word": "Earth",
+      "startSec": 27.6235,
+      "endSec": 27.6235
+    },
+    {
+      "word": "spins",
+      "startSec": 27.6235,
+      "endSec": 27.803500000000003
+    },
+    {
+      "word": "back",
+      "startSec": 27.803500000000003,
+      "endSec": 27.803500000000003
+    },
+    {
+      "word": "up,",
+      "startSec": 27.803500000000003,
+      "endSec": 27.803500000000003
+    },
+    {
+      "word": "snapping",
+      "startSec": 27.803500000000003,
+      "endSec": 27.803500000000003
+    },
+    {
+      "word": "everything",
+      "startSec": 27.803500000000003,
+      "endSec": 27.803500000000003
+    },
+    {
+      "word": "in",
+      "startSec": 27.803500000000003,
+      "endSec": 27.803500000000003
+    },
+    {
+      "word": "reverse.",
+      "startSec": 27.803500000000003,
+      "endSec": 27.803500000000003
+    }
+  ]
+}

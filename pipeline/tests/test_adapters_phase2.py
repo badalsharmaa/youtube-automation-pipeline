@@ -82,3 +82,31 @@ def test_free_hybrid_video_falls_back_cleanly(tmp_path: Path) -> None:
     )
     out = png_adapter.generate_scene("Fallback test", VideoFormat.SHORTS_9_16, tmp_path / "out.png")
     assert out.exists() and out.suffix == ".png"
+
+
+def test_nasa_broll_filter_and_procedural_prefix(tmp_path: Path) -> None:
+    from pipeline.adapters.visuals_free_video import is_clean_broll_metadata
+
+    assert not is_clean_broll_metadata("Top 20 Earth Images of 2020", "")
+    assert not is_clean_broll_metadata("NASA Scientist Interview on Oceans", "")
+    assert not is_clean_broll_metadata("MMS Explained Cartoon", "animated overview")
+    assert is_clean_broll_metadata("ISS Earth Horizon Orbit 4K", "Spacecraft view of Earth")
+
+    proc_adapter = FreeHybridVideoAdapter(source_priority=(), cache_dir=tmp_path / "cache")
+    preset_path = proc_adapter.generate_scene(
+        "procedural:solar_orbits", VideoFormat.SHORTS_9_16, tmp_path / "out.png"
+    )
+    assert str(preset_path) == "procedural_cosmic_solar_orbits"
+
+
+def test_merge_punctuation_tokens_merges_hyphens() -> None:
+    from pipeline.core.domain.models import WordTimestamp
+
+    words = [
+        WordTimestamp("super", 0.0, 0.3),
+        WordTimestamp("-ocean.", 0.3, 0.6),
+        WordTimestamp("mega-", 0.7, 0.9),
+        WordTimestamp("tsunami", 0.9, 1.2),
+    ]
+    merged = merge_punctuation_tokens(words)
+    assert [w.word for w in merged] == ["super-ocean.", "mega-tsunami"]

@@ -29,7 +29,7 @@
     {
       "scene_id": "s3_oceans",
       "narration_text": "Mega-tsunamis taller than skyscrapers would erase every coastline in minutes.",
-      "visual_prompt": "ocean waves storm earth",
+      "visual_prompt": "hurricane ocean storm satellite earth",
       "start_sec": 8.0,
       "end_sec": 12.0,
       "motion_type": "dutch_tilt",
@@ -40,7 +40,7 @@
     {
       "scene_id": "s4_bulge",
       "narration_text": "Earth's equatorial bulge collapses, flooding both poles into two super-oceans.",
-      "visual_prompt": "earth globe north pole ice",
+      "visual_prompt": "procedural:globe",
       "start_sec": 12.0,
       "end_sec": 16.0,
       "motion_type": "dolly_out",
@@ -51,7 +51,7 @@
     {
       "scene_id": "s5_core",
       "narration_text": "Our iron core shears, triggering global quakes and killing Earth's magnetic shield.",
-      "visual_prompt": "solar wind magnetic field earth",
+      "visual_prompt": "procedural:solar_orbits",
       "start_sec": 16.0,
       "end_sec": 20.2,
       "motion_type": "macro_zoom",
@@ -62,7 +62,7 @@
     {
       "scene_id": "s6_outro",
       "narration_text": "One second later, Earth spins back up, snapping everything in reverse.",
-      "visual_prompt": "planet earth sunrise space",
+      "visual_prompt": "procedural:timeline_tunnel",
       "start_sec": 20.2,
       "end_sec": 24.4,
       "motion_type": "dolly_in",

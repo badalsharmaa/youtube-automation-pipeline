@@ -93,7 +93,11 @@ def produce_video(
             )
 
         if visual_qa is not None and hasattr(visual_qa, "verify_and_fix_scene_asset"):
-            asset_path = visual_qa.verify_and_fix_scene_asset(asset_path, actual_dur)  # type: ignore[attr-defined]
+            try:
+                asset_path = visual_qa.verify_and_fix_scene_asset(asset_path, actual_dur)  # type: ignore[attr-defined]
+            except ValueError:
+                theme = "untold" if "untold" in template_id.lower() else "cosmic"
+                asset_path = Path(f"procedural_{theme}")
 
         prepared_scenes.append(
             replace(

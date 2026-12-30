@@ -76,6 +76,36 @@ def detect_black_intervals(video_path: Path, min_dur: float = 0.25) -> list[tupl
     return parse_blackdetect_output(proc.stderr)
 
 
+def probe_video_frame_luma(video_path: Path, timestamp_sec: float = 1.0) -> tuple[float, float]:
+    """Sample a single video frame via ffmpeg and return (mean_luma, stddev_luma)."""
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise RuntimeError("ffmpeg is required to sample video frames.")
+    proc = subprocess.run(
+        [
+            ffmpeg,
+            "-ss",
+            f"{max(0.0, timestamp_sec):.2f}",
+            "-i",
+            str(video_path),
+            "-vframes",
+            "1",
+            "-f",
+            "image2pipe",
+            "-vcodec",
+            "png",
+            "-",
+        ],
+        capture_output=True,
+        check=True,
+    )
+    from io import BytesIO
+
+    with Image.open(BytesIO(proc.stdout)) as img:
+        stat = ImageStat.Stat(img.convert("L"))
+        return float(stat.mean[0]), float(stat.stddev[0])
+
+
 class FFmpegVisualQAInspector:
     """Pre-render asset auto-healer and post-render frame/spec validator."""
 
@@ -124,6 +154,22 @@ class FFmpegVisualQAInspector:
                             capture_output=True,
                         )
                         healed.replace(asset_path)
+
+            # Frame-level quality gate: reject bright-white slides & flat title cards
+            sample_ts = min(1.0, max(0.1, info["duration_sec"] * 0.3))
+            mean_luma, stddev_luma = probe_video_frame_luma(asset_path, sample_ts)
+            if mean_luma < 6.0:
+                raise ValueError(
+                    f"Video asset '{asset_path.name}' rejected: near-black clip (luma={mean_luma:.1f})."
+                )
+            if mean_luma > 215.0:
+                raise ValueError(
+                    f"Video asset '{asset_path.name}' rejected: bright-white slide/explainer (luma={mean_luma:.1f})."
+                )
+            if stddev_luma < 2.0:
+                raise ValueError(
+                    f"Video asset '{asset_path.name}' rejected: flat/blank card (stddev={stddev_luma:.1f})."
+                )
             return asset_path
 
         return asset_path
