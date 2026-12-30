@@ -1,0 +1,74 @@
+{
+  "channel_slug": "science_what_if",
+  "title": "What If Earth Stopped Spinning for 1 Second?",
+  "format": "9:16",
+  "open_loop_timestamps": [7.5, 15.0],
+  "scenes": [
+    {
+      "scene_id": "s1_hook",
+      "narration_text": "If Earth stopped for one second, you'd fly east at a thousand miles per hour.",
+      "visual_prompt": "earth rotating from space",
+      "start_sec": 0.0,
+      "end_sec": 4.2,
+      "motion_type": "dolly_in",
+      "sfx_cue": "sub_drop",
+      "callout": "1,670 KM/H INSTANTLY",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s2_inertia",
+      "narration_text": "The ground halts, but our atmosphere and oceans keep their supersonic speed.",
+      "visual_prompt": "hurricane earth atmosphere space",
+      "start_sec": 4.2,
+      "end_sec": 8.0,
+      "motion_type": "whip_pan",
+      "sfx_cue": "whoosh",
+      "callout": "SUPERSONIC WINDS",
+      "is_pattern_interrupt": false
+    },
+    {
+      "scene_id": "s3_oceans",
+      "narration_text": "Mega-tsunamis taller than skyscrapers would erase every coastline in minutes.",
+      "visual_prompt": "ocean waves storm earth",
+      "start_sec": 8.0,
+      "end_sec": 12.0,
+      "motion_type": "dutch_tilt",
+      "sfx_cue": "sub_drop",
+      "callout": "GLOBAL MEGA-TSUNAMIS",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s4_bulge",
+      "narration_text": "Earth's equatorial bulge collapses, flooding both poles into two super-oceans.",
+      "visual_prompt": "earth globe north pole ice",
+      "start_sec": 12.0,
+      "end_sec": 16.0,
+      "motion_type": "dolly_out",
+      "sfx_cue": "ui_pop",
+      "callout": "TWO POLAR SUPER-OCEANS",
+      "is_pattern_interrupt": false
+    },
+    {
+      "scene_id": "s5_core",
+      "narration_text": "Our iron core shears, triggering global quakes and killing Earth's magnetic shield.",
+      "visual_prompt": "solar wind magnetic field earth",
+      "start_sec": 16.0,
+      "end_sec": 20.2,
+      "motion_type": "macro_zoom",
+      "sfx_cue": "whoosh",
+      "callout": "MAGNETIC SHIELD OFFLINE",
+      "is_pattern_interrupt": true
+    },
+    {
+      "scene_id": "s6_outro",
+      "narration_text": "One second later, Earth spins back up, snapping everything in reverse.",
+      "visual_prompt": "planet earth sunrise space",
+      "start_sec": 20.2,
+      "end_sec": 24.4,
+      "motion_type": "dolly_in",
+      "sfx_cue": "ui_pop",
+      "callout": "1 SECOND = TOTAL RESET",
+      "is_pattern_interrupt": false
+    }
+  ]
+}

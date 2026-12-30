@@ -77,9 +77,14 @@ class FFmpegMasterAdapter:
             return out_path
 
         cmd = [ffmpeg, "-y", "-i", str(video_path)]
-        filter_parts: list[str] = [
-            "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[voice_mix][voice_sc]"
-        ]
+        if has_music and music_path is not None:
+            filter_parts: list[str] = [
+                "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[voice_mix][voice_sc]"
+            ]
+        else:
+            filter_parts = [
+                "[0:a]aresample=48000,aformat=channel_layouts=stereo[voice_mix]"
+            ]
         mix_labels: list[str] = ["[voice_mix]"]
         input_idx = 1
 
